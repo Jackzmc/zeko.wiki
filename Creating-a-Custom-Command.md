@@ -8,7 +8,7 @@ module.exports = {
       logger.info('Initalized!');  
     },
     exit(client) {
-        
+        logger.info("I am now exiting");
     },
     run(client,msg,args,flags,logger) {
         

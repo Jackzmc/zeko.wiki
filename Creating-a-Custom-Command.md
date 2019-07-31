@@ -21,7 +21,8 @@ module.exports = {
            debug: Boolean //will make any --debug convert to true/false and dont use text behind it
            debug: { //this will define 'debug' as boolean, with 'd' also being the same thing. 
                type: Boolean,
-               aliases: ["d"]
+               aliases: ["d"], //is optional
+               description: "An example description of flags purpose" //is optional
            }
         }
     },

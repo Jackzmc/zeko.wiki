@@ -13,4 +13,4 @@ Welcome to the Zeko Wiki!
 View the [configuration guide here](https://github.com/Jackzmc/zeko/wiki/Configuration) on settings you can change for Zeko. 
 
 ## More Modules
-You can grab some custom, non-core modules that I have created at my [zeko-releases](https://github.com/Jackzmc/zeko-modules/) repository. Just download the [latest release](https://github.com/Jackzmc/zeko-modules/releases/latest) and copy the contents of the folder to the root (where index.js is)
+You can grab some custom, non-core modules that I have created at my [zeko-modules](https://github.com/Jackzmc/zeko-modules/) repository. Just download the [latest release](https://github.com/Jackzmc/zeko-modules/releases/latest) and copy the contents of the folder to the root (where index.js is)

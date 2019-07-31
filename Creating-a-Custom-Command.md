@@ -22,6 +22,7 @@ module.exports = {
            debug: { //this will define 'debug' as boolean, with 'd' also being the same thing. 
                type: Boolean,
                aliases: ["d"], //is optional
+               default: true //is optional, can be string too
                description: "An example description of flags purpose" //is optional
            }
         }

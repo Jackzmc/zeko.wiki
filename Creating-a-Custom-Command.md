@@ -1,6 +1,6 @@
 Creating a custom command is similar to creating a module.
 
-### Command File
+### Syntax
 The basic command should look like this template:
 ```js
 module.exports = {

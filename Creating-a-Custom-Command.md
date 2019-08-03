@@ -58,6 +58,7 @@ In the config property you can define these keys:
 * usageIfNotSet - This will automatically send the help menu if there are no arguments, not running your code
 * flags - Will parse flags into their correct types. Is optional, with default being strings [See above for example]
 * hideFlags - Will not automatically show the flags option above in help menu.
+* hidden - Will not be shown in the help menu. 
 
 ## Command Help Properties
 These properties will be used in the help menu

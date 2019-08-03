@@ -9,7 +9,7 @@ Quotes are only required if there are symbols or want to keep white spaces on th
 
 ### Environmental Variables
 * **TOKEN [required]** - Your discord bot token from https://discordapp.com/developers
-* **PREFIX** - The prefix to use for the bot. Word based need a space with quotes around it
+* **PREFIX** - The prefix to use for the bot.
 * **LOGGER_DEBUG_LEVEL** - Debug Level of logger. Will be ignored if PRODUCTION is set
 * **LOADER_AUTO_RELOAD** - Enable auto reloading of modules, commands, and events
 * **DATABASE_AUTOSAVE_INTERVAL** - Duration (ms) to autosave data.db & settings.db [not used atm]
@@ -21,11 +21,9 @@ which would be stored in the `db/` folder
 
 #### Prefix Information
 The prefix is optional and will default to `>`
-If you want to just use a symbol, simply make the prefix that symbol
+Symbols can be merged with commands (?ping, >ping), but word prefixes will need a space (alexa ping, zeko ping)
 ```env
 PREFIX=;
-```
-but if you want to use a word like "alexa" or "zeko":
-```env
-PREFIX="zeko "
+#or:
+PREFIX=alexa
 ```
